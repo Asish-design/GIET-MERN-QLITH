@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* .container{
+    width: 700px;
+    height: 500px;
+    margin: 40px auto;
+    border: 2px solid black;
+    float: left; */
+/* }
+.item{
+    float: left;
+}
+.item1{
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    position: absolute;
+    top: 50px;
+}
+.item2{
+     width: 150px;
+    height: 150px;
+    background-color: red;
+}
+.item3{
+     width: 150px;
+    height: 150px;
+    background-color: green;
+} */
+ .paragraph{
+    background-color: red;
+    position: fixed;
+    left: 0;
+    top: 0;}
+    nav{
+    width: 100vw;
+    height: 70px;
+    box-shadow: 2px 2px 5px black;
+    display: flex;
+
+}
+.nav-logo{
+    width: 30%;
+    background-color: brown;
+}
+ul{
+    width: 60%;
+    background-color: blue;
+}

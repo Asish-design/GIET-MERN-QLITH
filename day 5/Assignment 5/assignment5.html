@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grid Layout Example</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+
+  .container {
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "hero main"
+      "sidebar extra"
+      "related-images related-posts"
+      "footer footer";
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: auto;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  header {
+    grid-area: header;
+    background-color: #5bc0de;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .hero {
+    grid-area: hero;
+    background-color: #d6c7eb;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .main {
+    grid-area: main;
+    background-color: #f0c040;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .sidebar {
+    grid-area: sidebar;
+    background-color: #9acd32;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .extra {
+    grid-area: extra;
+    background-color: #999999;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .related-images {
+    grid-area: related-images;
+    background-color: #3cb371;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .related-posts {
+    grid-area: related-posts;
+    background-color: #f4c2c2;
+    text-align: center;
+    padding: 20px;
+  }
+
+  footer {
+    grid-area: footer;
+    background-color: #ffa500;
+    text-align: center;
+    padding: 20px;
+  }
+
+  /* Responsive layout */
+  @media (max-width: 768px) {
+    .container {
+      grid-template-areas:
+        "header"
+        "hero"
+        "main"
+        "sidebar"
+        "extra"
+        "related-images"
+        "related-posts"
+        "footer";
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>Header</header>
+    <div class="hero">Hero</div>
+    <div class="main">Main Content</div>
+    <div class="sidebar">Sidebar</div>
+    <div class="extra">Extra Content</div>
+    <div class="related-images">Related Images</div>
+    <div class="related-posts">Related Posts</div>
+    <footer>Footer</footer>
+  </div>
+</body>
+</html>
